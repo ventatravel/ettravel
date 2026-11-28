@@ -1,0 +1,1 @@
+Ejecuta el ciclo completo para: $ARGUMENTS. Orden: researcher → data-engineer → backtester → analyst → executor (solo paper) → /improve. Corre `make run` y resume el resultado con veredicto y siguientes pasos.
